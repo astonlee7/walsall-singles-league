@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Walsall Singles League</title>
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="logo"><img src="./assets/logo.svg" alt="Walsall Singles League logo"/></div>
+        <div>
+          <div style="font-size:14px; font-weight:900; line-height:1">Walsall Singles League</div>
+          <div class="small">2025/26 · Walsall</div>
+        </div>
+        <span class="badge">International Rules</span>
+      </div>
+      <div class="spacer"></div>
+      <div class="menu">
+        <a class="link" href="./index.html">Home</a>
+        <a class="link" href="./division.html?div=div1">Premier</a>
+        <a class="link" href="./division.html?div=div2">Div 1</a>
+        <a class="link" href="./division.html?div=div3">Div 2</a>
+        <a class="link" href="./division.html?div=div4">Div 3</a>
+        <a class="link" href="./division.html?div=div5">Div 4</a>
+      </div>
+    </div>
+  </div>
+
+  
+<div class="container hero">
+  <div class="hero-card">
+    <div>
+      <h1 class="h1">Walsall Singles League</h1>
+      <p class="sub">Player lists are live across all 5 divisions. Add fixtures/results in <b>data.json</b> and the tables will update automatically.</p>
+      <div class="pills">
+        <div class="pill"><b>Match Night:</b>&nbsp;<span id="matchNight">TBC</span></div>
+        <div class="pill"><b>Season:</b>&nbsp;<span id="season">2025/26</span></div>
+        <div class="pill"><b>Location:</b>&nbsp;<span id="location">Walsall</span></div>
+      </div>
+      <div style="margin-top:16px;">
+        <a class="btn" href="./division.html?div=div1">Go to Premier →</a>
+      </div>
+      <div class="small" style="margin-top:10px;">Replace <code>assets/logo.svg</code> with your exact logo (same filename) to update it everywhere.</div>
+    </div>
+
+    <div class="card" style="align-self:stretch;">
+      <div class="head">
+        <h2>Latest news</h2>
+        <span class="small" id="newsCount"></span>
+      </div>
+      <div class="body" id="news"></div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="grid">
+    <div class="card">
+      <div class="head"><h2>Divisions</h2></div>
+      <div class="body" id="divCards"></div>
+    </div>
+
+    <div class="card">
+      <div class="head"><h2>Players per division</h2></div>
+      <div class="body" id="counts"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(async function(){
+  const data = await loadData();
+  document.getElementById('matchNight').textContent = data.league.matchNight || 'TBC';
+  document.getElementById('season').textContent = data.league.season || '';
+  document.getElementById('location').textContent = data.league.location || '';
+
+  const news = (data.news || []).slice().sort((a,b)=> (b.date||'').localeCompare(a.date||''));
+  document.getElementById('newsCount').textContent = news.length ? `${news.length} item(s)` : '';
+  const newsEl = document.getElementById('news');
+  if(!news.length){
+    newsEl.textContent = "No news yet.";
+  }else{
+    for(const n of news.slice(0,5)){
+      const block = document.createElement('div');
+      block.innerHTML = `<div style="font-weight:800">${n.title}</div>
+                         <div class="small">${fmtDate(n.date)}</div>
+                         <div style="margin-top:6px; color: var(--muted); line-height:1.45">${n.body}</div>
+                         <hr class="sep"/>`;
+      newsEl.appendChild(block);
+    }
+  }
+
+  const divCards = document.getElementById('divCards');
+  divCards.innerHTML = '';
+  for(const d of data.divisions){
+    const a = document.createElement('a');
+    a.href = `./division.html?div=${encodeURIComponent(d.id)}`;
+    a.className = 'card';
+    a.style.display = 'block';
+    a.style.marginBottom = '10px';
+    a.style.padding = '14px';
+    a.innerHTML = `<div style="display:flex; justify-content:space-between; gap:10px; align-items:center;">
+        <div>
+          <div style="font-weight:900">${d.name}</div>
+          <div class="small">${(d.teams||[]).length} players</div>
+        </div>
+        <div style="color:var(--brand2); font-weight:800;">Open →</div>
+      </div>`;
+    divCards.appendChild(a);
+  }
+
+  const counts = document.getElementById('counts');
+  counts.innerHTML = '';
+  for(const d of data.divisions){
+    const row = document.createElement('div');
+    row.style.padding = '10px 12px';
+    row.style.borderRadius = '14px';
+    row.style.border = '1px solid rgba(255,255,255,.10)';
+    row.style.background = 'rgba(255,255,255,.04)';
+    row.style.marginTop = '10px';
+    row.innerHTML = `<b>${d.name}</b><div class="small">${(d.teams||[]).length} players</div>`;
+    counts.appendChild(row);
+  }
+})();
+</script>
+
+
+  <div class="container footer">© 2026 Walsall Singles League · Fixtures, results and tables</div>
+  <script src="./app.js"></script>
+</body>
+</html>

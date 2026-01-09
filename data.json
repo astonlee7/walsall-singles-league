@@ -1,0 +1,1380 @@
+{
+  "league": {
+    "name": "Walsall Singles League",
+    "season": "2025/26",
+    "matchNight": "TBC",
+    "location": "Walsall",
+    "contactEmail": "walsallsinglesleague@gmail.com",
+    "instagram": "",
+    "facebook": ""
+  },
+  "divisions": [
+    {
+      "id": "div1",
+      "name": "Premier Division",
+      "teams": [
+        {
+          "id": "adam-james",
+          "name": "Adam James",
+          "home": "",
+          "address": ""
+        },
+        {
+          "id": "alex-joyce",
+          "name": "Alex Joyce",
+          "home": "Midland",
+          "address": "Midland Snooker Club, Units 3A\u20134, Bilston Key Industrial Estate, Oxford Street, Bilston WV14 7DW"
+        },
+        {
+          "id": "dean-white",
+          "name": "Dean White",
+          "home": "Old Hall",
+          "address": "Old Hall Snooker Club, Old Hall Industrial Estate, Revival Street, Bloxwich, Walsall WS3 3HJ"
+        },
+        {
+          "id": "kez-cresswell",
+          "name": "Kez Cresswell",
+          "home": "Garros",
+          "address": "Garros Pool Hall, 75 Willenhall Road, Darlaston, Wednesbury WS10 8JG"
+        },
+        {
+          "id": "lee-stanton",
+          "name": "Lee Stanton",
+          "home": "TBA",
+          "address": ""
+        },
+        {
+          "id": "scott-sjoerdsma",
+          "name": "Scott Sjoerdsma",
+          "home": "Old Hall",
+          "address": "Old Hall Snooker Club, Old Hall Industrial Estate, Revival Street, Bloxwich, Walsall WS3 3HJ"
+        },
+        {
+          "id": "sharon-james",
+          "name": "Sharon James",
+          "home": "TBA",
+          "address": ""
+        },
+        {
+          "id": "si-clarke",
+          "name": "Si Clarke",
+          "home": "",
+          "address": ""
+        }
+      ],
+      "fixtures": [
+        {
+          "week": 1,
+          "date": "2025-09-04",
+          "matches": [
+            {
+              "home": "adam-james",
+              "away": "si-clarke",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "alex-joyce",
+              "away": "sharon-james",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "dean-white",
+              "away": "scott-sjoerdsma",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "kez-cresswell",
+              "away": "lee-stanton",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 2,
+          "date": "2025-09-11",
+          "matches": [
+            {
+              "home": "adam-james",
+              "away": "sharon-james",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "si-clarke",
+              "away": "scott-sjoerdsma",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "alex-joyce",
+              "away": "lee-stanton",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "dean-white",
+              "away": "kez-cresswell",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 3,
+          "date": "2025-09-18",
+          "matches": [
+            {
+              "home": "adam-james",
+              "away": "scott-sjoerdsma",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "sharon-james",
+              "away": "lee-stanton",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "si-clarke",
+              "away": "kez-cresswell",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "alex-joyce",
+              "away": "dean-white",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 4,
+          "date": "2025-09-25",
+          "matches": [
+            {
+              "home": "adam-james",
+              "away": "lee-stanton",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "scott-sjoerdsma",
+              "away": "kez-cresswell",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "sharon-james",
+              "away": "dean-white",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "si-clarke",
+              "away": "alex-joyce",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 5,
+          "date": "2025-10-02",
+          "matches": [
+            {
+              "home": "adam-james",
+              "away": "kez-cresswell",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "lee-stanton",
+              "away": "dean-white",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "scott-sjoerdsma",
+              "away": "alex-joyce",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "sharon-james",
+              "away": "si-clarke",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 6,
+          "date": "2025-10-09",
+          "matches": [
+            {
+              "home": "adam-james",
+              "away": "dean-white",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "kez-cresswell",
+              "away": "alex-joyce",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "lee-stanton",
+              "away": "si-clarke",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "scott-sjoerdsma",
+              "away": "sharon-james",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 7,
+          "date": "2025-10-16",
+          "matches": [
+            {
+              "home": "adam-james",
+              "away": "alex-joyce",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "dean-white",
+              "away": "si-clarke",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "kez-cresswell",
+              "away": "sharon-james",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "lee-stanton",
+              "away": "scott-sjoerdsma",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        }
+      ],
+      "rules": {
+        "winPoints": 2,
+        "drawPoints": 1,
+        "lossPoints": 0
+      }
+    },
+    {
+      "id": "div2",
+      "name": "Division 1",
+      "teams": [
+        {
+          "id": "adam-helsby",
+          "name": "Adam Helsby",
+          "home": "",
+          "address": ""
+        },
+        {
+          "id": "craig-homer",
+          "name": "Craig Homer",
+          "home": "Old Hall",
+          "address": "Old Hall Snooker Club, Old Hall Industrial Estate, Revival Street, Bloxwich, Walsall WS3 3HJ"
+        },
+        {
+          "id": "dwight-solomon",
+          "name": "Dwight Solomon",
+          "home": "Midland",
+          "address": "Midland Snooker Club, Units 3A\u20134, Bilston Key Industrial Estate, Oxford Street, Bilston WV14 7DW"
+        },
+        {
+          "id": "glen-noad",
+          "name": "Glen Noad",
+          "home": "",
+          "address": ""
+        },
+        {
+          "id": "lee-aston",
+          "name": "Lee Aston",
+          "home": "",
+          "address": ""
+        },
+        {
+          "id": "matt-ward",
+          "name": "Matt Ward",
+          "home": "FOC as per you",
+          "address": ""
+        },
+        {
+          "id": "matty-oakley",
+          "name": "Matty Oakley",
+          "home": "Beechdale",
+          "address": "Beechdale Social Club, Stephenson Square, Birchills Leamore, Walsall WS2 7DX"
+        },
+        {
+          "id": "ryan-watton",
+          "name": "Ryan Watton",
+          "home": "Old Hall",
+          "address": "Old Hall Snooker Club, Old Hall Industrial Estate, Revival Street, Bloxwich, Walsall WS3 3HJ"
+        }
+      ],
+      "fixtures": [
+        {
+          "week": 1,
+          "date": "2025-09-04",
+          "matches": [
+            {
+              "home": "adam-helsby",
+              "away": "ryan-watton",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "craig-homer",
+              "away": "matty-oakley",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "dwight-solomon",
+              "away": "matt-ward",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "glen-noad",
+              "away": "lee-aston",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 2,
+          "date": "2025-09-11",
+          "matches": [
+            {
+              "home": "adam-helsby",
+              "away": "matty-oakley",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "ryan-watton",
+              "away": "matt-ward",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "craig-homer",
+              "away": "lee-aston",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "dwight-solomon",
+              "away": "glen-noad",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 3,
+          "date": "2025-09-18",
+          "matches": [
+            {
+              "home": "adam-helsby",
+              "away": "matt-ward",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "matty-oakley",
+              "away": "lee-aston",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "ryan-watton",
+              "away": "glen-noad",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "craig-homer",
+              "away": "dwight-solomon",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 4,
+          "date": "2025-09-25",
+          "matches": [
+            {
+              "home": "adam-helsby",
+              "away": "lee-aston",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "matt-ward",
+              "away": "glen-noad",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "matty-oakley",
+              "away": "dwight-solomon",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "ryan-watton",
+              "away": "craig-homer",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 5,
+          "date": "2025-10-02",
+          "matches": [
+            {
+              "home": "adam-helsby",
+              "away": "glen-noad",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "lee-aston",
+              "away": "dwight-solomon",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "matt-ward",
+              "away": "craig-homer",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "matty-oakley",
+              "away": "ryan-watton",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 6,
+          "date": "2025-10-09",
+          "matches": [
+            {
+              "home": "adam-helsby",
+              "away": "dwight-solomon",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "glen-noad",
+              "away": "craig-homer",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "lee-aston",
+              "away": "ryan-watton",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "matt-ward",
+              "away": "matty-oakley",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 7,
+          "date": "2025-10-16",
+          "matches": [
+            {
+              "home": "adam-helsby",
+              "away": "craig-homer",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "dwight-solomon",
+              "away": "ryan-watton",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "glen-noad",
+              "away": "matty-oakley",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "lee-aston",
+              "away": "matt-ward",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        }
+      ],
+      "rules": {
+        "winPoints": 2,
+        "drawPoints": 1,
+        "lossPoints": 0
+      }
+    },
+    {
+      "id": "div3",
+      "name": "Division 2",
+      "teams": [
+        {
+          "id": "andy-munn",
+          "name": "Andy Munn",
+          "home": "TBA",
+          "address": ""
+        },
+        {
+          "id": "billy-white",
+          "name": "Billy White",
+          "home": "Old Hall",
+          "address": "Old Hall Snooker Club, Old Hall Industrial Estate, Revival Street, Bloxwich, Walsall WS3 3HJ"
+        },
+        {
+          "id": "connor-abley",
+          "name": "Connor Abley",
+          "home": "B. Moor",
+          "address": ""
+        },
+        {
+          "id": "gavin-cooper",
+          "name": "Gavin Cooper",
+          "home": "Old Hall",
+          "address": "Old Hall Snooker Club, Old Hall Industrial Estate, Revival Street, Bloxwich, Walsall WS3 3HJ"
+        },
+        {
+          "id": "jacko",
+          "name": "Jacko",
+          "home": "B. Moor",
+          "address": ""
+        },
+        {
+          "id": "mark-carr",
+          "name": "Mark Carr",
+          "home": "Old Hall/Nags",
+          "address": ""
+        },
+        {
+          "id": "rich-mason",
+          "name": "Rich Mason",
+          "home": "King Street",
+          "address": "King Street Progressive Club & Institute, 27 King Street, Walsall Wood, Walsall WS9 9LN"
+        },
+        {
+          "id": "steve-bickley",
+          "name": "Steve Bickley",
+          "home": "BK Arena",
+          "address": "The BK Arena, 36 Mulberry Road, Bloxwich, Walsall WS3 2NQ"
+        }
+      ],
+      "fixtures": [
+        {
+          "week": 1,
+          "date": "2025-09-04",
+          "matches": [
+            {
+              "home": "andy-munn",
+              "away": "steve-bickley",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "billy-white",
+              "away": "rich-mason",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "connor-abley",
+              "away": "mark-carr",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "gavin-cooper",
+              "away": "jacko",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 2,
+          "date": "2025-09-11",
+          "matches": [
+            {
+              "home": "andy-munn",
+              "away": "rich-mason",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "steve-bickley",
+              "away": "mark-carr",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "billy-white",
+              "away": "jacko",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "connor-abley",
+              "away": "gavin-cooper",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 3,
+          "date": "2025-09-18",
+          "matches": [
+            {
+              "home": "andy-munn",
+              "away": "mark-carr",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "rich-mason",
+              "away": "jacko",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "steve-bickley",
+              "away": "gavin-cooper",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "billy-white",
+              "away": "connor-abley",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 4,
+          "date": "2025-09-25",
+          "matches": [
+            {
+              "home": "andy-munn",
+              "away": "jacko",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "mark-carr",
+              "away": "gavin-cooper",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "rich-mason",
+              "away": "connor-abley",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "steve-bickley",
+              "away": "billy-white",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 5,
+          "date": "2025-10-02",
+          "matches": [
+            {
+              "home": "andy-munn",
+              "away": "gavin-cooper",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "jacko",
+              "away": "connor-abley",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "mark-carr",
+              "away": "billy-white",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "rich-mason",
+              "away": "steve-bickley",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 6,
+          "date": "2025-10-09",
+          "matches": [
+            {
+              "home": "andy-munn",
+              "away": "connor-abley",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "gavin-cooper",
+              "away": "billy-white",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "jacko",
+              "away": "steve-bickley",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "mark-carr",
+              "away": "rich-mason",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 7,
+          "date": "2025-10-16",
+          "matches": [
+            {
+              "home": "andy-munn",
+              "away": "billy-white",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "connor-abley",
+              "away": "steve-bickley",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "gavin-cooper",
+              "away": "rich-mason",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "jacko",
+              "away": "mark-carr",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        }
+      ],
+      "rules": {
+        "winPoints": 2,
+        "drawPoints": 1,
+        "lossPoints": 0
+      }
+    },
+    {
+      "id": "div4",
+      "name": "Division 3",
+      "teams": [
+        {
+          "id": "chris-gardiner",
+          "name": "Chris Gardiner",
+          "home": "Old Hall",
+          "address": "Old Hall Snooker Club, Old Hall Industrial Estate, Revival Street, Bloxwich, Walsall WS3 3HJ"
+        },
+        {
+          "id": "jamie-fletcher",
+          "name": "Jamie Fletcher",
+          "home": "Nags Head",
+          "address": "Nags Head, 109 The Green, Darlaston, Walsall WS10 8JP"
+        },
+        {
+          "id": "jay-plant",
+          "name": "Jay Plant",
+          "home": "Beechdale",
+          "address": "Beechdale Social Club, Stephenson Square, Birchills Leamore, Walsall WS2 7DX"
+        },
+        {
+          "id": "keaton-hough",
+          "name": "Keaton Hough",
+          "home": "Nags Head",
+          "address": "Nags Head, 109 The Green, Darlaston, Walsall WS10 8JP"
+        },
+        {
+          "id": "liam-brooks",
+          "name": "Liam Brooks",
+          "home": "TBA",
+          "address": ""
+        },
+        {
+          "id": "mark-fleet",
+          "name": "Mark Fleet",
+          "home": "Midland",
+          "address": "Midland Snooker Club, Units 3A\u20134, Bilston Key Industrial Estate, Oxford Street, Bilston WV14 7DW"
+        },
+        {
+          "id": "paul-heath",
+          "name": "Paul Heath",
+          "home": "Old Hall",
+          "address": "Old Hall Snooker Club, Old Hall Industrial Estate, Revival Street, Bloxwich, Walsall WS3 3HJ"
+        },
+        {
+          "id": "steven-brooks",
+          "name": "Steven Brooks",
+          "home": "Midland",
+          "address": "Midland Snooker Club, Units 3A\u20134, Bilston Key Industrial Estate, Oxford Street, Bilston WV14 7DW"
+        }
+      ],
+      "fixtures": [
+        {
+          "week": 1,
+          "date": "2025-09-04",
+          "matches": [
+            {
+              "home": "chris-gardiner",
+              "away": "steven-brooks",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "jamie-fletcher",
+              "away": "paul-heath",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "jay-plant",
+              "away": "mark-fleet",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "keaton-hough",
+              "away": "liam-brooks",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 2,
+          "date": "2025-09-11",
+          "matches": [
+            {
+              "home": "chris-gardiner",
+              "away": "paul-heath",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "steven-brooks",
+              "away": "mark-fleet",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "jamie-fletcher",
+              "away": "liam-brooks",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "jay-plant",
+              "away": "keaton-hough",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 3,
+          "date": "2025-09-18",
+          "matches": [
+            {
+              "home": "chris-gardiner",
+              "away": "mark-fleet",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "paul-heath",
+              "away": "liam-brooks",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "steven-brooks",
+              "away": "keaton-hough",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "jamie-fletcher",
+              "away": "jay-plant",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 4,
+          "date": "2025-09-25",
+          "matches": [
+            {
+              "home": "chris-gardiner",
+              "away": "liam-brooks",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "mark-fleet",
+              "away": "keaton-hough",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "paul-heath",
+              "away": "jay-plant",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "steven-brooks",
+              "away": "jamie-fletcher",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 5,
+          "date": "2025-10-02",
+          "matches": [
+            {
+              "home": "chris-gardiner",
+              "away": "keaton-hough",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "liam-brooks",
+              "away": "jay-plant",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "mark-fleet",
+              "away": "jamie-fletcher",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "paul-heath",
+              "away": "steven-brooks",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 6,
+          "date": "2025-10-09",
+          "matches": [
+            {
+              "home": "chris-gardiner",
+              "away": "jay-plant",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "keaton-hough",
+              "away": "jamie-fletcher",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "liam-brooks",
+              "away": "steven-brooks",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "mark-fleet",
+              "away": "paul-heath",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 7,
+          "date": "2025-10-16",
+          "matches": [
+            {
+              "home": "chris-gardiner",
+              "away": "jamie-fletcher",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "jay-plant",
+              "away": "steven-brooks",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "keaton-hough",
+              "away": "paul-heath",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "liam-brooks",
+              "away": "mark-fleet",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        }
+      ],
+      "rules": {
+        "winPoints": 2,
+        "drawPoints": 1,
+        "lossPoints": 0
+      }
+    },
+    {
+      "id": "div5",
+      "name": "Division 4",
+      "teams": [
+        {
+          "id": "andy-bourne",
+          "name": "Andy Bourne",
+          "home": "Nags Head",
+          "address": "Nags Head, 109 The Green, Darlaston, Walsall WS10 8JP"
+        },
+        {
+          "id": "ben-jones",
+          "name": "Ben Jones",
+          "home": "Old Hall",
+          "address": "Old Hall Snooker Club, Old Hall Industrial Estate, Revival Street, Bloxwich, Walsall WS3 3HJ"
+        },
+        {
+          "id": "ethan-rhoden",
+          "name": "Ethan Rhoden",
+          "home": "Midland",
+          "address": "Midland Snooker Club, Units 3A\u20134, Bilston Key Industrial Estate, Oxford Street, Bilston WV14 7DW"
+        },
+        {
+          "id": "kayleigh-joyce",
+          "name": "Kayleigh Joyce",
+          "home": "Midland",
+          "address": "Midland Snooker Club, Units 3A\u20134, Bilston Key Industrial Estate, Oxford Street, Bilston WV14 7DW"
+        },
+        {
+          "id": "mandy-talbot",
+          "name": "Mandy Talbot",
+          "home": "Midland",
+          "address": "Midland Snooker Club, Units 3A\u20134, Bilston Key Industrial Estate, Oxford Street, Bilston WV14 7DW"
+        },
+        {
+          "id": "nick-cotterell",
+          "name": "Nick Cotterell",
+          "home": "Beechdale",
+          "address": "Beechdale Social Club, Stephenson Square, Birchills Leamore, Walsall WS2 7DX"
+        },
+        {
+          "id": "paul-durbin",
+          "name": "Paul Durbin",
+          "home": "Old Hall",
+          "address": "Old Hall Snooker Club, Old Hall Industrial Estate, Revival Street, Bloxwich, Walsall WS3 3HJ"
+        },
+        {
+          "id": "tommy-bannister",
+          "name": "Tommy Bannister",
+          "home": "Beechdale",
+          "address": "Beechdale Social Club, Stephenson Square, Birchills Leamore, Walsall WS2 7DX"
+        }
+      ],
+      "fixtures": [
+        {
+          "week": 1,
+          "date": "2025-09-04",
+          "matches": [
+            {
+              "home": "andy-bourne",
+              "away": "tommy-bannister",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "ben-jones",
+              "away": "paul-durbin",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "ethan-rhoden",
+              "away": "nick-cotterell",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "kayleigh-joyce",
+              "away": "mandy-talbot",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 2,
+          "date": "2025-09-11",
+          "matches": [
+            {
+              "home": "andy-bourne",
+              "away": "paul-durbin",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "tommy-bannister",
+              "away": "nick-cotterell",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "ben-jones",
+              "away": "mandy-talbot",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "ethan-rhoden",
+              "away": "kayleigh-joyce",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 3,
+          "date": "2025-09-18",
+          "matches": [
+            {
+              "home": "andy-bourne",
+              "away": "nick-cotterell",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "paul-durbin",
+              "away": "mandy-talbot",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "tommy-bannister",
+              "away": "kayleigh-joyce",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "ben-jones",
+              "away": "ethan-rhoden",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 4,
+          "date": "2025-09-25",
+          "matches": [
+            {
+              "home": "andy-bourne",
+              "away": "mandy-talbot",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "nick-cotterell",
+              "away": "kayleigh-joyce",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "paul-durbin",
+              "away": "ethan-rhoden",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "tommy-bannister",
+              "away": "ben-jones",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 5,
+          "date": "2025-10-02",
+          "matches": [
+            {
+              "home": "andy-bourne",
+              "away": "kayleigh-joyce",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "mandy-talbot",
+              "away": "ethan-rhoden",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "nick-cotterell",
+              "away": "ben-jones",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "paul-durbin",
+              "away": "tommy-bannister",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 6,
+          "date": "2025-10-09",
+          "matches": [
+            {
+              "home": "andy-bourne",
+              "away": "ethan-rhoden",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "kayleigh-joyce",
+              "away": "ben-jones",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "mandy-talbot",
+              "away": "tommy-bannister",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "nick-cotterell",
+              "away": "paul-durbin",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        },
+        {
+          "week": 7,
+          "date": "2025-10-16",
+          "matches": [
+            {
+              "home": "andy-bourne",
+              "away": "ben-jones",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "ethan-rhoden",
+              "away": "tommy-bannister",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "kayleigh-joyce",
+              "away": "paul-durbin",
+              "homeScore": null,
+              "awayScore": null
+            },
+            {
+              "home": "mandy-talbot",
+              "away": "nick-cotterell",
+              "homeScore": null,
+              "awayScore": null
+            }
+          ]
+        }
+      ],
+      "rules": {
+        "winPoints": 2,
+        "drawPoints": 1,
+        "lossPoints": 0
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-01-08",
+      "title": "Fixtures released",
+      "body": "Full round-robin fixtures have now been generated for all divisions."
+    },
+    {
+      "date": "2026-01-08",
+      "title": "Divisions published",
+      "body": "Player lists for all 5 divisions are now live. Fixtures & results can be added next."
+    }
+  ]
+}

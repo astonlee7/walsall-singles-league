@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Division · Walsall Singles League</title>
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="logo"><img src="./assets/logo.svg" alt="Walsall Singles League logo"/></div>
+        <div>
+          <div style="font-size:14px; font-weight:900; line-height:1">Walsall Singles League</div>
+          <div class="small">2025/26 · Walsall</div>
+        </div>
+        <span class="badge">International Rules</span>
+      </div>
+      <div class="spacer"></div>
+      <div class="menu">
+        <a class="link" href="./index.html">Home</a>
+        <a class="link" href="./division.html?div=div1">Premier</a>
+        <a class="link" href="./division.html?div=div2">Div 1</a>
+        <a class="link" href="./division.html?div=div3">Div 2</a>
+        <a class="link" href="./division.html?div=div4">Div 3</a>
+        <a class="link" href="./division.html?div=div5">Div 4</a>
+      </div>
+    </div>
+  </div>
+
+  
+<div class="container hero">
+  <div class="hero-card">
+    <div>
+      <h1 class="h1" id="title">Division</h1>
+      <p class="sub" id="subtitle">League table, fixtures and results.</p>
+      <div class="pills">
+        <div class="pill"><b>Players:</b>&nbsp;<span id="teamCount">0</span></div>
+        <div class="pill"><b>Match Night:</b>&nbsp;<span id="matchNight">TBC</span></div>
+        <div class="pill"><b>Season:</b>&nbsp;<span id="season">2025/26</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="head"><h2>Quick links</h2></div>
+      <div class="body" id="quickLinks"></div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="grid">
+    <div class="card">
+      <div class="head"><h2>League table</h2></div>
+      <div class="body">
+        <table class="table" id="table">
+          <thead>
+            <tr>
+              <th>#</th><th>Player</th><th>P</th><th>W</th><th>D</th><th>L</th><th>F</th><th>A</th><th>Pts</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <div class="small" style="margin-top:8px;">Sorting: points, then frame difference, then frames for.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="head"><h2>Fixtures & results</h2></div>
+      <div class="body" id="nextRound"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(async function(){
+  const data = await loadData();
+  document.getElementById('matchNight').textContent = data.league.matchNight || 'TBC';
+  document.getElementById('season').textContent = data.league.season || '';
+
+  const params = new URLSearchParams(location.search);
+  const divId = params.get('div') || 'div1';
+  const div = (data.divisions || []).find(d => d.id === divId) || data.divisions?.[0];
+
+  if(!div){
+    document.getElementById('title').textContent = "Division not found";
+    return;
+  }
+
+  document.getElementById('title').textContent = div.name;
+  document.getElementById('subtitle').textContent = `${data.league.name} · ${data.league.location}`;
+  document.getElementById('teamCount').textContent = (div.teams||[]).length;
+
+  const q = document.getElementById('quickLinks');
+  q.innerHTML = '';
+  for(const d of data.divisions){
+    const a = document.createElement('a');
+    a.className = 'btn';
+    a.style.marginRight = '8px';
+    a.style.marginBottom = '8px';
+    a.href = `./division.html?div=${encodeURIComponent(d.id)}`;
+    a.textContent = d.name;
+    q.appendChild(a);
+  }
+
+  const rows = computeTable(div);
+  const tb = document.querySelector('#table tbody');
+  tb.innerHTML = '';
+  rows.forEach((t, idx) => {
+    const tr = document.createElement('tr');
+    const venue = t.home ? `<div class="small">${t.home}</div>` : '';
+    tr.innerHTML = `<td>${idx+1}</td>
+                    <td><b>${t.name}</b>${venue}</td>
+                    <td>${t.P}</td><td>${t.W}</td><td>${t.D}</td><td>${t.L}</td>
+                    <td>${t.F}</td><td>${t.A}</td><td><b>${t.Pts}</b></td>`;
+    tb.appendChild(tr);
+  });
+
+  const wrap = document.getElementById('nextRound');
+  if(!(div.fixtures||[]).length){
+    wrap.innerHTML = `<div style="font-weight:900">No fixtures added yet</div>
+                      <div class="small">Send your fixture list (or just the format you use) and I’ll add it in.</div>`;
+    return;
+  }
+
+  const next = (div.fixtures||[]).find(r => (r.matches||[]).some(m => m.homeScore === null || m.awayScore === null)) || div.fixtures[0];
+  wrap.innerHTML = `<div style="font-weight:900">Week ${next.week}</div><div class="small">${fmtDate(next.date)}</div>`;
+})();
+</script>
+
+
+  <div class="container footer">© 2026 Walsall Singles League · Fixtures, results and tables</div>
+  <script src="./app.js"></script>
+</body>
+</html>
